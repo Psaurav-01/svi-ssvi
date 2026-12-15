@@ -1,0 +1,16 @@
+{
+  "taken_at_utc": "2026-12-14T03:50:58+00:00",
+  "quotes_as_of": "2026-12-11 16:00 New York (Friday close)",
+  "source": "Yahoo Finance via yfinance (fetched by scripts/fetch_options.py in the derivative-pricing repo)",
+  "risk_free_rate": 0.04244999885559082,
+  "risk_free_source": "^IRX (13-week T-bill), continuous-compounding approximation; only used as a starting point, the forwards and discount factors are read from put-call parity",
+  "spot": {"SPX": 7066.169921875},
+  "files": {"SPX": "SPX_chain_2026-12-14.csv"},
+  "history": {
+    "file": "history_2026-12-14.csv",
+    "first_date": "2016-01-04",
+    "last_date": "2026-12-11",
+    "trading_days": 2752,
+    "columns": "SPX, SPY close (unadjusted), SPY_div (cash dividend paid that day), VIX close, IRX (13-week T-bill yield, percent)"
+  }
+}

@@ -1,0 +1,14 @@
+chain,step,removed,rows_left
+SPX,raw quotes,,2593
+SPX,bid = 0,187.0,2406
+SPX,ask <= bid,40.0,2366
+SPX,spread > 25% of mid,45.0,2321
+SPX,expired,0.0,2321
+SPX,ask below no-arbitrage floor,45.0,2276
+SPX,not monotone in strike,16.0,2260
+SPX,not convex in strike,119.0,2141
+SPX,flag only: last trade before valuation day,0.0,624
+SPX,expiry has no parity forward (< 10 strike pairs),44.0,2097
+SPX,in-the-money side (keep OTM only),864.0,1233
+SPX,mid below 0.10 index points,0.0,1233
+SPX,mid outside Black-76 price bounds,0.0,1233

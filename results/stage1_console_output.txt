@@ -1,0 +1,36 @@
+chain                                             step  removed  rows_left
+  SPX                                       raw quotes      NaN       2593
+  SPX                                          bid = 0    187.0       2406
+  SPX                                       ask <= bid     40.0       2366
+  SPX                              spread > 25% of mid     45.0       2321
+  SPX                                          expired      0.0       2321
+  SPX                     ask below no-arbitrage floor     45.0       2276
+  SPX                           not monotone in strike     16.0       2260
+  SPX                             not convex in strike    119.0       2141
+  SPX       flag only: last trade before valuation day      0.0        624
+  SPX expiry has no parity forward (< 10 strike pairs)     44.0       2097
+  SPX                in-the-money side (keep OTM only)    864.0       1233
+  SPX                      mid below 0.10 index points      0.0       1233
+  SPX                mid outside Black-76 price bounds      0.0       1233
+
+1233 OTM quotes on 7 expiries
+
+    expiry  days       T  quotes  puts  calls  forward       DF  parity_rate_%  k_min  k_max  ATM_vol_%  theta_ATM_total_var  median_bidask_volpts_|k|<=5%  median_bidask_volpts_all  lee_left_max_w/|k|  lee_right_max_w/|k|
+2026-12-21    10 0.02740     181   107     74  7107.87 0.998064          7.074 -0.203  0.054      18.98             0.000987                         0.134                     0.149               0.033                0.010
+2026-12-30    19 0.05205     146    77     69  7114.60 0.997250          5.291 -0.276  0.066      18.61             0.001803                         0.154                     0.158               0.046                0.015
+2027-01-08    28 0.07671     210   123     87  7122.26 0.996880          4.074 -0.437  0.081      18.76             0.002698                         0.140                     0.146               0.064                0.018
+2027-02-12    63 0.17260      96    51     45  7149.53 0.991912          4.705 -0.804  0.112      18.79             0.006091                         0.113                     0.119               0.108                0.030
+2027-04-16   126 0.34521     250   171     79  7194.51 0.983923          4.695 -1.018  0.164      18.85             0.012261                         0.151                     0.161               0.151                0.039
+2027-07-16   217 0.59452     176   112     64  7268.15 0.972175          4.747 -0.885  0.208      19.03             0.021520                         0.153                     0.176               0.186                0.051
+2027-12-17   371 1.01644     174   123     51  7394.77 0.949863          5.061 -1.168  0.218      19.12             0.037176                         0.141                     0.164               0.234                0.088
+
+Calendar check (w_short - w_long must be <= 0 at every k):
+     short       long  grid_points  mid_crossings  tradable_crossings  smallest_margin
+2026-12-21 2026-12-30           41              0                   0         0.000426
+2026-12-30 2027-01-08           41              0                   0         0.000494
+2027-01-08 2027-02-12           41              0                   0         0.001988
+2027-02-12 2027-04-16           41              0                   0         0.003284
+2027-04-16 2027-07-16           41              0                   0         0.004568
+2027-07-16 2027-12-17           41              0                   0         0.008859
+
+ATM total variance increasing in T: True

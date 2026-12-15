@@ -1,0 +1,4 @@
+surface,parameters,rmse_volpts,max_abs_volpts,expiries_with_butterfly_arb,expiry_pairs_with_calendar_arb
+SVI per expiry (Stage 2),35,0.239,1.42,7 of 7,3 of 6
+"SSVI, power-law phi",10,1.598,14.19,0 of 7,0 of 6
+arbitrage-free SVI (penalised refit),35,0.316,2.54,0 of 7,0 of 6

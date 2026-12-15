@@ -1,0 +1,9 @@
+measure,vol_%
+"30-day variance swap from surface, k in [-3, 3]",22.07
+"same, strikes limited to the quoted 28-day range",21.82
+30-day ATM implied vol from surface,18.68
+VIX close 11 Dec 2026,23.25
+"VIX rebuilt from the cleaned chain (Project 1, Cboe formula)",22.04
+"SPX realised vol, last 21 trading days",27.12
+"VIX percentile, 2016-01-04 to 2026-12-11 (2752 days)",81.7
+VIX median over the same 10 years,16.87

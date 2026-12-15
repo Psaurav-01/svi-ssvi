@@ -1,0 +1,30 @@
+SSVI: rho -0.6375, eta 1.2214, gamma 0.4565
+   theta increasing: True
+   max theta*phi*(1+|rho|) (< 4): 0.3254435812931475
+   max theta*phi^2*(1+|rho|) (<= 4): 1.7618688902425255
+   eta*(1+|rho|) (<= 2): 1.9999999999996925
+   gamma (0, 0.5]: 0.4564941110463688
+
+    expiry  days  SVI_rmse  SVI_max  SSVI_rmse  SSVI_max  arbfree_SVI_rmse  arbfree_SVI_max  market_min_w_over_theta  SSVI_floor_1_minus_rho2
+2026-12-21    10     0.245     0.94      1.391      5.89             0.275             0.79                    0.563                    0.594
+2026-12-30    19     0.190     1.06      0.893      5.18             0.231             0.46                    0.527                    0.594
+2027-01-08    28     0.178     1.16      1.357     10.18             0.236             1.49                    0.524                    0.594
+2027-02-12    63     0.272     1.16      2.710     14.19             0.447             2.41                    0.541                    0.594
+2027-04-16   126     0.305     1.42      2.079     11.75             0.402             2.54                    0.515                    0.594
+2027-07-16   217     0.262     0.94      1.408      6.58             0.317             1.35                    0.492                    0.594
+2027-12-17   371     0.167     1.03      0.959      5.29             0.265             1.54                    0.518                    0.594
+
+    expiry  days         a        b       rho         m    sigma  left_wing_slope  right_wing_slope  best_start  max_constraint_violation
+2026-12-21    10 -0.003735 0.035368 -0.814442 -0.112124 0.194179           0.0642            0.0066 Stage 2 fit              5.764685e-09
+2026-12-30    19 -0.005953 0.038323 -0.674660 -0.047037 0.228634           0.0642            0.0125  SSVI slice              0.000000e+00
+2027-01-08    28 -0.007482 0.046060 -0.664983 -0.030772 0.238997           0.0767            0.0154 Stage 2 fit              1.054747e-08
+2027-02-12    63 -0.019541 0.078035 -0.504061  0.010518 0.322556           0.1174            0.0387  SSVI slice              0.000000e+00
+2027-04-16   126 -0.034242 0.109152 -0.442725  0.054779 0.397200           0.1575            0.0608  SSVI slice              0.000000e+00
+2027-07-16   217 -0.051800 0.136302 -0.453260  0.085649 0.489138           0.1981            0.0745  SSVI slice              0.000000e+00
+2027-12-17   371 -0.070023 0.161028 -0.448594  0.155984 0.572232           0.2333            0.0888 Stage 2 fit              1.533310e-09
+
+All 1,233 quotes, arbitrage checked on k in [-3, 3] (60,001 points):
+                             surface  parameters  rmse_volpts  max_abs_volpts expiries_with_butterfly_arb expiry_pairs_with_calendar_arb
+            SVI per expiry (Stage 2)          35        0.239            1.42                      7 of 7                         3 of 6
+                 SSVI, power-law phi          10        1.598           14.19                      0 of 7                         0 of 6
+arbitrage-free SVI (penalised refit)          35        0.316            2.54                      0 of 7                         0 of 6

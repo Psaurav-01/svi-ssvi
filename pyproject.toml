@@ -1,0 +1,13 @@
+[project]
+name = "svi-ssvi"
+version = "0.1.0"
+description = "Arbitrage-free SVI and SSVI implied volatility surfaces calibrated to real SPX option quotes"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "pandas", "matplotlib"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
